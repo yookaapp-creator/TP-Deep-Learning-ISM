@@ -1,0 +1,33 @@
+# ==========================================
+# TP DEEP LEARNING - ISM DAKAR
+# Fichiers à exclure de GitHub
+# ==========================================
+
+# Environnement virtuel Python
+.venv/
+venv/
+env/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Cache Jupyter
+.ipynb_checkpoints/
+
+# Fichiers temporaires
+*.tmp
+*.log
+
+# Configuration locale et secrets
+.env
+.env.*
+!.env.example
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Paramètres locaux de VS Code
+.vscode/
